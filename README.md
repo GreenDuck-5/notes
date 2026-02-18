@@ -29,3 +29,4 @@ anything made for school has no copyright
 ## Contribute
 ***
 Not being used for this class. Instrucions for how to submit a change to the repository
+notes
